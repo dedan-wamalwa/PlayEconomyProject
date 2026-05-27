@@ -1,0 +1,43 @@
+## Core Build Outputs
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+
+## IDE and Editor Folders
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Rider & JetBrains
+.idea/
+*.sln.iml
+
+## Operating System Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+## User-Specific Settings
+/*.user
+/*.userosscache
+/*.suo
+/*.suo.bak
+
+## Test and Coverage Results
+TestResults/
+*.sequenced
+*.coverage
+*.coveragexml
+
+## Local App Settings & Secrets (Crucial for Microservices)
+appsettings.Development.json
+appsettings.Local.json
+.secrets.json
+*.local.*
+.env.*
+*.env
